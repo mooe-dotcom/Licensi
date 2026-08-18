@@ -1,0 +1,16 @@
+{
+  "licenses": [
+    {
+      "productId": "CLUB-SYSTEM",
+      "ownerId": "8979932785",
+      "active": true,
+      "note": "Lisensi berdasarkan ID owner (User) - berlaku di semua game milik User ini"
+    },
+    {
+      "productId": "CLUB-SYSTEM",
+      "groupId": "411974038",
+      "active": true,
+      "note": "Lisensi berdasarkan ID komunitas/Group - berlaku di semua game milik Group ini"
+    }
+  ]
+}
